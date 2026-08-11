@@ -1,0 +1,15 @@
+{
+  "lighting": {
+    "golden": "warm golden sunlight, long shadows",
+    "overcast": "soft diffused cloudy light",
+    "night": "realistic night lighting"
+  },
+  "season": {
+    "autumn": "fallen leaves, warm tones",
+    "rain": "wet ground reflections"
+  },
+  "people": {
+    "none": "empty scene",
+    "with": "few walking adults"
+  }
+}
